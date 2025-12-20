@@ -13,7 +13,7 @@ export function HeroSection() {
           <div className="max-w-4xl">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-panel mb-8 text-sm text-purple-300">
               <Sparkles className="h-4 w-4 animate-glow-pulse" />
-              <span>Open to Summer 2025 Internships</span>
+              <span>Open to Summer 2026 Internships</span>
             </div>
 
             <h1 className="text-5xl lg:text-7xl font-bold mb-6 leading-tight text-balance bg-gradient-to-r from-white via-purple-200 to-fuchsia-200 bg-clip-text text-transparent">
@@ -24,7 +24,7 @@ export function HeroSection() {
             </p>
             <p className="text-lg text-muted-foreground mb-12 max-w-3xl leading-relaxed">
               Building hardware-software systems from silicon to application. Experienced in embedded firmware, machine
-              learning research, and full-stack development. Specializing in{" "}
+              learning research, and full-stack development. Interested in{" "}
               <span className="text-purple-300">embedded systems</span>,{" "}
               <span className="text-fuchsia-300">robotics</span>, <span className="text-violet-300">XR</span>, and{" "}
               <span className="text-purple-300">chip design</span>.
@@ -34,9 +34,12 @@ export function HeroSection() {
               <Button
                 size="lg"
                 className="group bg-gradient-to-r from-purple-600 to-fuchsia-600 hover:from-purple-500 hover:to-fuchsia-500 border-0 shadow-lg shadow-purple-500/25"
+                asChild
               >
-                View Resume
-                <FileText className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
+                <a href="/Wyatt_Harris_Resume.pdf" target="_blank" rel="noopener noreferrer">
+                  View Resume
+                  <FileText className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
+                </a>
               </Button>
               <Button
                 size="lg"
@@ -55,7 +58,7 @@ export function HeroSection() {
                 className="border-purple-500/50 hover:bg-purple-500/10 hover:border-purple-400/70 bg-transparent"
                 asChild
               >
-                <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">
+                <a href="https://www.linkedin.com/in/wyatt-harris-2123swe" target="_blank" rel="noopener noreferrer">
                   LinkedIn
                   <Linkedin className="ml-2 h-4 w-4" />
                 </a>
