@@ -13,6 +13,7 @@ interface ProjectCardProps {
     approach: string
     stack: string[]
     outcomes: string[]
+    period: string
   }
 }
 
@@ -27,6 +28,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
         <CardTitle className="text-2xl bg-gradient-to-r from-white to-purple-200 bg-clip-text text-transparent">
           {project.title}
         </CardTitle>
+        <p className="text-sm text-purple-400/80 font-medium mb-1">{project.period}</p>
         <CardDescription className="text-base text-muted-foreground">{project.description}</CardDescription>
       </CardHeader>
       <CardContent>
