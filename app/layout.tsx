@@ -16,7 +16,7 @@ const jetbrains = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://wyatt-portfolio.vercel.app"),
+  metadataBase: new URL("https://wyatt-portfolio-fawn.vercel.app"),
   title: "Wyatt Harris — Computer Engineer & Builder",
   description:
     "UF Computer Engineering student specializing in embedded systems, ML, and product. Eagle Scout. 1st Place hackathon winner. Published ML researcher.",

@@ -43,7 +43,7 @@ export function Research() {
               <p className="mt-3 text-sm text-secondary">{entry.authors}</p>
             )}
             {entry.affiliation && (
-              <p className="mt-0.5 font-mono text-xs text-tertiary">
+              <p className="mt-0.5 font-mono text-xs text-secondary">
                 {entry.affiliation}
               </p>
             )}

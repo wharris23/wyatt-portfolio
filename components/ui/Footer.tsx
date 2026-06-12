@@ -9,7 +9,7 @@ export function Footer() {
           href={personal.linkedin}
           target="_blank"
           rel="noopener noreferrer"
-          className="text-tertiary transition-colors hover:text-accent"
+          className="text-secondary transition-colors hover:text-accent"
         >
           LinkedIn
         </a>
@@ -17,13 +17,13 @@ export function Footer() {
           href={personal.github}
           target="_blank"
           rel="noopener noreferrer"
-          className="text-tertiary transition-colors hover:text-accent"
+          className="text-secondary transition-colors hover:text-accent"
         >
           GitHub
         </a>
         <a
           href={`mailto:${personal.email}`}
-          className="text-tertiary transition-colors hover:text-accent"
+          className="text-secondary transition-colors hover:text-accent"
         >
           Email
         </a>

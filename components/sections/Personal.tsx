@@ -56,7 +56,7 @@ function DragGallery() {
           </motion.figure>
         ))}
       </motion.div>
-      <p className="mt-5 font-mono text-xs text-tertiary">
+      <p className="mt-5 font-mono text-xs text-secondary">
         ← drag to explore →
       </p>
     </div>

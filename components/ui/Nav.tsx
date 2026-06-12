@@ -55,7 +55,7 @@ export function Nav() {
         <a
           href="#home"
           className="text-lg font-bold tracking-tight text-accent"
-          aria-label="Back to top"
+          aria-label="WH — back to top"
         >
           WH
         </a>

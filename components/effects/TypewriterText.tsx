@@ -55,7 +55,8 @@ export function TypewriterText({
   const shown = reduced ? strings[0] : text;
 
   return (
-    <span className={className} aria-label={strings[0]}>
+    <span className={className}>
+      <span className="sr-only">{strings[0]}</span>
       <span aria-hidden>{shown}</span>
       <span className="type-caret" aria-hidden />
     </span>
